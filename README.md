@@ -17,7 +17,7 @@
 - [Project Classification — класифікація проєкту та аналіз оточення](project-classification.md)
 - [Project Lifecycle — життєвий цикл проєкту](project-lifecycle.md)
 - * [Jira Project Setup — налаштування проєкту в Jira](./jira-setup.md)
-- * [Jira Roadmap]([https:/nubip-team-d34kzvrm.atlassian.net](https://nubip-team-d34kzvrm.atlassian.net/jira/software/projects/UG/boards/3/timeline))
+- * [Jira Roadmap](https://nubip-team-d34kzvrm.atlassian.net/jira/software/projects/UG/boards/3/timeline)
 ## Основна мета
 
 Створити зручне середовище для взаємодії першокурсників і старшокурсників, у якому нові студенти зможуть знаходити менторів, отримувати поради та швидше адаптуватися до навчання в університеті.
