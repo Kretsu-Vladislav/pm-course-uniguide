@@ -17,7 +17,7 @@
 - [Project Classification — класифікація проєкту та аналіз оточення](project-classification.md)
 - [Project Lifecycle — життєвий цикл проєкту](project-lifecycle.md)
 - * [Jira Project Setup — налаштування проєкту в Jira](./jira-setup.md)
-- * [Jira Roadmap](https://твій-домен.atlassian.net/jira/software/projects/КЛЮЧ/boards/ID/timeline)
+- * [Jira Roadmap] docs
 
 ## Основна мета
 
