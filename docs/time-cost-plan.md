@@ -1,6 +1,6 @@
 # План часу та вартості проекту Uni_Guide
 
-**Команда:** 1 учасник | **Jira:** [Jira Timeline](https:/nubip-team-d34kzvrm.atlassian.net) | **Дата:** 30.11.2026
+**Команда:** 1 учасник | **Jira:** [Jira Timeline](https://nubip-team-d34kzvrm.atlassian.net/jira/software/projects/UG/boards/3/timeline) | **Дата:** 30.11.2026
 
 ---
 
