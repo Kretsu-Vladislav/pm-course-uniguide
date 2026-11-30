@@ -3,7 +3,7 @@
 ## Project Info
 - **Project Name:** Uni_Guide
 - **Project Key:** UG
-- **Jira URL:** nubip-team-d34kzvrm.atlassian.net
+- **Jira URL:** https:/nubip-team-d34kzvrm.atlassian.net
 
 ## Epics
 | Epic | Опис | К-ть Stories |
