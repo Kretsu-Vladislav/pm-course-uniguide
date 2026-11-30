@@ -3,7 +3,7 @@
 ## Project Info
 - **Project Name:** Uni_Guide
 - **Project Key:** UG
-- **Jira URL:** https:/nubip-team-d34kzvrm.atlassian.net
+- **Jira URL:** [https:/nubip-team-d34kzvrm.atlassian.net](https://nubip-team-d34kzvrm.atlassian.net/jira/software/projects/UG/boards/3/backlog?epics=visible)
 
 ## Epics
 | Epic | Опис | К-ть Stories |
