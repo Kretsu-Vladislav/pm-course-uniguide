@@ -16,6 +16,7 @@
 - [Project Brief — опис проєкту](project-brief.md)
 - [Project Classification — класифікація проєкту та аналіз оточення](project-classification.md)
 - [Project Lifecycle — життєвий цикл проєкту](project-lifecycle.md)
+- * [Jira Project Setup — налаштування проєкту в Jira](./jira-setup.md)
 
 ## Основна мета
 
